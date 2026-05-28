@@ -1,0 +1,55 @@
+# Python caches and local build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Experiment outputs and generated artifacts
+runs/
+outputs/
+checkpoints/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gif
+*.mp4
+*.png
+*.csv
+*.zip
+
+# Large/reference material that should be linked or released separately
+paper/
+*.pdf
+
+# Local editor/agent state
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local clone of the upstream reference implementation.
+# The Torch implementation does not import it at runtime; keep analysis notes in
+# gym_ste_v2_analysis.md and clone upstream separately when needed.
+gym_ste_v2/
